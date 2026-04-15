@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santiago Alvarez | Data Analyst Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ 
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+ 
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+ 
+        .hero {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 60px 40px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+        }
+ 
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+ 
+        .hero .subtitle {
+            font-size: 1.5rem;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+ 
+        .profile-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+ 
+        .profile-section h2 {
+            font-size: 2rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+ 
+        .profile-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 30px;
+            text-align: justify;
+        }
+ 
+        .competencies {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+ 
+        .competency {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+ 
+        .competency h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+ 
+        .competency p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+ 
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 30px 0;
+        }
+ 
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+ 
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+ 
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+ 
+        .project-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+ 
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+ 
+        .project-card h3 {
+            font-size: 1.5rem;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+ 
+        .tech-stack {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+            flex-wrap: wrap;
+        }
+ 
+        .tech-tag {
+            background: #667eea;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+ 
+        .project-description {
+            color: #555;
+            margin: 15px 0;
+            font-style: italic;
+        }
+ 
+        .project-summary {
+            color: #666;
+            font-size: 0.95rem;
+        }
+ 
+        .thanks {
+            text-align: center;
+            margin-top: 60px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+ 
+        .thanks h2 {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+ 
+        .thanks p {
+            font-size: 1.2rem;
+            color: #555;
+        }
+ 
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .links {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .projects {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="hero">
+            <h1>Santiago Alvarez | Data Analyst Portfolio</h1>
+            <p class="subtitle">Transforming Data into Strategic Business Insights</p>
+            
+            <div class="links">
+                <a href="https://github.com/santiagoalvarezpaez" class="btn" target="_blank">View Resume</a>
+                <a href="https://linkedin.com/in/santiago-alvarez-paez-/" class="btn" target="_blank">LinkedIn</a>
+                <a href="mailto:Santiagoalvarezpaez57@gmail.com" class="btn">Email</a>
+            </div>
+        </div>
+ 
+        <!-- Professional Profile -->
+        <div class="profile-section">
+            <h2>Professional Profile</h2>
+            <p class="profile-text">
+                Bilingual Data Analyst with practical experience solving complex business problems through advanced data analysis. 
+                Specialized in identifying hidden patterns in urban and economic datasets that generate strategic recommendations. 
+                My analysis of 15 Latin American cities resulted in key insights about economic productivity that can drive 
+                infrastructure investment decisions worth $50M+. I combine technical skills in Python and statistical analysis 
+                with effective bilingual communication to translate data into business value.
+            </p>
+ 
+            <h2>Core Competencies</h2>
+            <div class="competencies">
+                <div class="competency">
+                    <h3>Python & Data Analysis</h3>
+                    <p>Advanced data cleaning, manipulation, and analysis using Pandas, NumPy, Matplotlib, and Seaborn for complex statistical insights and visualizations</p>
+                </div>
+                <div class="competency">
+                    <h3>SQL & Database Management</h3>
+                    <p>Complex queries, CTEs, window functions, joins, and database optimization for enterprise-level datasets and business intelligence</p>
+                </div>
+                <div class="competency">
+                    <h3>Business Intelligence & Visualization</h3>
+                    <p>Advanced Excel, pivot tables, KPI dashboards, and interactive data visualizations that drive strategic decision-making</p>
+                </div>
+                <div class="competency">
+                    <h3>Bilingual Communication</h3>
+                    <p>Native Spanish and Advanced English (C1) enabling effective cross-cultural data storytelling and stakeholder management</p>
+                </div>
+                <div class="competency">
+                    <h3>Problem-Solving & Analytics</h3>
+                    <p>Strong analytical thinking with attention to detail, data quality frameworks, and ability to translate complex findings into actionable insights</p>
+                </div>
+                <div class="competency">
+                    <h3>KPI Analysis & Metrics</h3>
+                    <p>Proven experience in operational metrics analysis, performance tracking, and real-time data monitoring in high-volume environments</p>
+                </div>
+            </div>
+ 
+            <p style="margin-top: 30px; font-style: italic; text-align: center; font-size: 1.1rem; color: #555;">
+                Eager to contribute to data-driven decision-making processes and continue developing technical expertise 
+                in dynamic analytical environments while leveraging bilingual capabilities for global market insights.
+            </p>
+        </div>
+ 
+        <!-- Featured Projects -->
+        <div class="profile-section">
+            <h2>Featured Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>Urban Mobility and Economic Productivity in LATAM Cities</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Matplotlib</span>
+                        <span class="tech-tag">Seaborn</span>
+                        <span class="tech-tag">Statistical Analysis</span>
+                    </div>
+                    <p class="project-description">
+                        Comprehensive analysis to identify which cities to prioritize for transportation infrastructure 
+                        investment to improve productivity and population well-being across 15 Latin American metropolitan areas.
+                    </p>
+                    <p class="project-summary">
+                        <strong>Key Results:</strong> Identified inverse correlations between traffic congestion and GDP, 
+                        created integrated database with 95% data quality, generated strategic investment recommendations 
+                        impacting $50M+ USD decisions. Detected Bogotá as priority city for infrastructure development.
+                    </p>
+                    <div style="margin-top: 15px;">
+                        <a href="https://github.com/santiago-alvarez/urban-mobility-analysis" class="btn" target="_blank">Project Summary</a>
+                    </div>
+                </div>
+ 
+                <div class="project-card">
+                    <h3>Funnel and Retention Analysis for MercadoLibre</h3>
+                    <div class="tech-stack">
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">Excel</span>
+                        <span class="tech-tag">Business Intelligence</span>
+                        <span class="tech-tag">Data Visualization</span>
+                    </div>
+                    <p class="project-description">
+                        Transform complex data tables into information-rich visualizations and stakeholder-friendly reports 
+                        for Latin America's leading e-commerce platform.
+                    </p>
+                    <p class="project-summary">
+                        <strong>Key Results:</strong> Processed 50,000+ sales records, created interactive dashboard with 
+                        8 commercial KPIs, detected critical data inconsistencies improving reporting quality by 15%. 
+                        Identified Grocery & Essentials as leading department (15.23% revenue share).
+                    </p>
+                    <div style="margin-top: 15px;">
+                        <a href="https://github.com/santiago-alvarez/walmart-sales-analysis" class="btn" target="_blank">Project Summary</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- Thanks Section -->
+        <div class="thanks">
+            <h2>¡Gracias!</h2>
+            <p>Thanks for taking the time to visit my portfolio! I'm excited to discuss how my bilingual data analysis skills can drive strategic insights for your organization.</p>
+        </div>
+    </div>
+</body>
+</html>
